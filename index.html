@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dott. Tommaso Bertacco — Consulente Assicurativo Plurimandatario</title>
+<meta name="description" content="Dott. Tommaso Bertacco, consulente assicurativo plurimandatario iscritto al RUI sez. E. Analisi della protezione e preventivi RC Auto online. Collaboro con molte compagnie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fbf9f5;
+    --bg-warm:#f4efe6;
+    --surface:#ffffff;
+    --ink:#152233;
+    --ink-soft:#334155;
+    --muted:#6b7280;
+    --line:#e7e2d8;
+    --primary:#1e3a52;        /* deep petrol navy */
+    --primary-dark:#152838;
+    --primary-soft:#e6ecf1;
+    --accent:#b8975a;         /* champagne gold */
+    --accent-soft:#f1e8d4;
+    --terracotta:#b76b4e;     /* muted terracotta */
+    --terracotta-soft:#f0dccf;
+    --teal:#4a7c7e;           /* sage-teal */
+    --teal-soft:#dde8e7;
+    --warm:#a37148;           /* warm bronze */
+    --warm-soft:#ecd9c4;
+    --grad-hero:linear-gradient(135deg,#152838 0%,#1e3a52 45%,#2c5063 100%);
+    --grad-band:linear-gradient(135deg,#152838 0%,#1e3a52 60%,#2d4a5e 100%);
+    --grad-soft:linear-gradient(180deg,#fbf9f5 0%,#f4efe6 100%);
+    --shadow-sm:0 2px 8px rgba(21,34,51,0.04);
+    --shadow:0 10px 28px rgba(21,34,51,0.07);
+    --shadow-lg:0 20px 50px rgba(21,34,51,0.10);
+    --shadow-color:0 12px 28px rgba(184,151,90,0.18);
+    --radius:18px;
+    --radius-sm:12px;
+    --radius-lg:24px;
+    --sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    --serif:"Fraunces",Georgia,serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.65;
+    font-weight:400;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.15;color:var(--ink)}
+  h1{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:300}
+  h2{font-size:clamp(1.9rem,3.2vw,2.5rem);font-weight:400}
+  h3{font-size:1.4rem;font-weight:500}
+  h4{font-size:1.1rem;font-weight:500;font-family:var(--sans);letter-spacing:0}
+  a{color:var(--primary);text-decoration:none;transition:color .2s}
+  img{max-width:100%;display:block}
+  .container{max-width:1200px;margin:0 auto;padding:0 32px}
+
+  /* HEADER */
+  header{
+    background:rgba(251,248,244,0.85);
+    backdrop-filter:saturate(180%) blur(14px);
+    border-bottom:1px solid var(--line);
+    position:sticky;top:0;z-index:100;
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand-mark{
+    width:46px;height:46px;border-radius:12px;
+    background:var(--primary);
+    display:grid;place-items:center;color:#fff;
+    font-family:var(--serif);font-weight:600;font-size:1.15rem;
+    box-shadow:0 6px 16px rgba(21,34,51,0.16);
+    position:relative;
+  }
+  .brand-mark::after{
+    content:"";position:absolute;bottom:6px;left:50%;transform:translateX(-50%);
+    width:14px;height:1.5px;background:var(--accent);
+  }
+  .brand-text{line-height:1.2}
+  .brand-name{font-family:var(--serif);font-weight:500;font-size:1.15rem;color:var(--ink)}
+  .brand-sub{font-size:.74rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:3px;font-weight:500}
+  nav ul{list-style:none;display:flex;gap:32px;align-items:center}
+  nav a{color:var(--ink-soft);font-weight:500;font-size:.93rem;transition:color .2s}
+  nav a:hover{color:var(--primary)}
+  .nav-cta{
+    background:var(--primary);
+    color:#fff !important;padding:11px 22px;
+    border-radius:999px;font-weight:500;font-size:.88rem;
+    transition:all .25s;box-shadow:0 4px 14px rgba(21,34,51,0.18);
+  }
+  .nav-cta:hover{background:var(--primary-dark);transform:translateY(-1px);box-shadow:0 8px 20px rgba(21,34,51,0.22)}
+  .burger{display:none;background:none;border:0;color:var(--ink);cursor:pointer;width:38px;height:38px;border-radius:10px}
+  .burger:hover{background:var(--bg-warm)}
+  .burger svg{width:22px;height:22px}
+
+  /* HERO */
+  .hero{
+    background:var(--grad-hero);
+    padding:100px 0 130px;
+    position:relative;overflow:hidden;
+    color:#fff;
+  }
+  .hero::before{
+    content:"";position:absolute;
+    top:-300px;right:-200px;width:700px;height:700px;border-radius:50%;
+    background:radial-gradient(circle,rgba(184,151,90,0.22) 0%,transparent 65%);
+    pointer-events:none;
+  }
+  .hero::after{
+    content:"";position:absolute;
+    bottom:-250px;left:-200px;width:600px;height:600px;border-radius:50%;
+    background:radial-gradient(circle,rgba(74,124,126,0.18) 0%,transparent 65%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.3fr 1fr;gap:60px;align-items:center}
+  .hero-pill{
+    display:inline-flex;align-items:center;gap:10px;
+    background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.3);
+    backdrop-filter:blur(10px);
+    padding:8px 18px;border-radius:999px;
+    font-size:.82rem;color:#fff;font-weight:500;margin-bottom:26px;
+  }
+  .hero-pill .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(184,151,90,0.3)}
+  .hero h1{margin-bottom:22px;color:#fff}
+  .hero h1 em{font-style:italic;font-weight:400;color:var(--accent)}
+  .hero .lead{font-size:1.1rem;font-weight:400;line-height:1.75;color:rgba(255,255,255,0.92);max-width:560px;margin-bottom:36px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+
+  /* BUTTONS */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:14px 28px;font-family:var(--sans);font-weight:500;
+    font-size:.95rem;border-radius:999px;
+    border:1px solid transparent;cursor:pointer;transition:all .25s;
+    text-align:center;
+  }
+  .btn-primary{background:var(--primary);color:#fff;border-color:var(--primary);box-shadow:0 6px 18px rgba(21,34,51,0.18)}
+  .btn-primary:hover{background:var(--primary-dark);border-color:var(--primary-dark);transform:translateY(-2px);box-shadow:0 10px 26px rgba(21,34,51,0.24)}
+  .btn-accent{background:var(--accent);color:#fff;border-color:var(--accent);box-shadow:var(--shadow-color)}
+  .btn-accent:hover{background:#a0824a;border-color:#a0824a;transform:translateY(-2px);box-shadow:0 14px 34px rgba(184,151,90,0.28)}
+  .btn-soft{background:rgba(255,255,255,0.95);color:var(--ink);border-color:rgba(255,255,255,0.95)}
+  .btn-soft:hover{background:#fff;border-color:#fff;transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,0.08)}
+  .btn-gradient{background:var(--primary);color:#fff;border:1px solid var(--primary);box-shadow:0 6px 18px rgba(21,34,51,0.18)}
+  .btn-gradient:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-2px);box-shadow:0 12px 28px rgba(184,151,90,0.28)}
+  .btn-wa{background:#25D366;color:#fff;border-color:#25D366}
+  .btn-wa:hover{background:#1eb558;border-color:#1eb558;transform:translateY(-1px);box-shadow:var(--shadow)}
+  .btn-wide{width:100%}
+  .btn svg{width:18px;height:18px;flex-shrink:0}
+
+  /* HERO CARD */
+  .hero-card{
+    background:#fff;
+    border-radius:var(--radius-lg);
+    padding:40px;
+    box-shadow:0 24px 60px rgba(0,0,0,0.18);
+    position:relative;
+    border-top:3px solid var(--accent);
+  }
+  .hero-card .quote-mark{
+    font-family:var(--serif);font-size:3.6rem;line-height:.5;height:.5em;margin-bottom:14px;font-weight:300;
+    color:var(--accent);
+  }
+  .hero-card .quote{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.25rem;color:var(--ink);line-height:1.45;margin-bottom:18px}
+  .hero-card .body{color:var(--muted);font-size:.95rem;line-height:1.7}
+  .hero-card .signoff{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);display:flex;align-items:center;gap:12px}
+  .hero-card .signoff-mark{width:38px;height:38px;border-radius:50%;background:var(--primary);display:grid;place-items:center;color:#fff;font-family:var(--serif);font-weight:600;font-size:.9rem}
+  .hero-card .signoff-text{font-size:.85rem;color:var(--ink-soft);line-height:1.3}
+  .hero-card .signoff-text strong{display:block;color:var(--ink);font-weight:600}
+
+  /* SECTIONS */
+  section{padding:100px 0}
+  .section-head{text-align:center;max-width:680px;margin:0 auto 60px}
+  .eyebrow{
+    display:inline-block;
+    background:var(--primary-soft);
+    color:var(--primary);
+    font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    padding:7px 16px;border-radius:999px;margin-bottom:20px;
+    border:1px solid rgba(30,58,82,0.1);
+  }
+  .eyebrow.accent{background:var(--accent-soft);color:var(--accent);border-color:rgba(184,151,90,0.18)}
+  .eyebrow.mint{background:var(--teal-soft);color:var(--teal);border-color:rgba(74,124,126,0.18)}
+  .section-head h2{margin-bottom:14px}
+  .section-head p{color:var(--muted);font-size:1.05rem;line-height:1.75}
+
+  /* SERVICES */
+  .services{background:var(--bg)}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .service-card{
+    background:var(--surface);
+    border-radius:var(--radius);
+    padding:36px 32px;
+    box-shadow:var(--shadow-sm);
+    border:1px solid transparent;
+    transition:all .3s;
+    position:relative;overflow:hidden;
+  }
+  .service-card::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:2px;
+    background:var(--accent);
+    transform:translateY(-100%);transition:transform .3s;
+  }
+  .service-card:hover{
+    transform:translateY(-4px);
+    box-shadow:var(--shadow);
+  }
+  .service-card:hover::before{transform:translateY(0)}
+  .service-icon{
+    width:54px;height:54px;border-radius:14px;
+    background:var(--primary-soft);color:var(--primary);
+    display:grid;place-items:center;margin-bottom:22px;
+    transition:all .3s;
+    border:1px solid rgba(30,58,82,0.08);
+  }
+  .service-card:nth-child(2) .service-icon{background:var(--accent-soft);color:var(--accent);border-color:rgba(184,151,90,0.14)}
+  .service-card:nth-child(3) .service-icon{background:var(--terracotta-soft);color:var(--terracotta);border-color:rgba(183,107,78,0.14)}
+  .service-card:nth-child(4) .service-icon{background:var(--teal-soft);color:var(--teal);border-color:rgba(74,124,126,0.14)}
+  .service-card:nth-child(5) .service-icon{background:var(--warm-soft);color:var(--warm);border-color:rgba(163,113,72,0.14)}
+  .service-card:nth-child(6) .service-icon{background:var(--primary-soft);color:var(--primary);border-color:rgba(30,58,82,0.08)}
+  .service-card:hover .service-icon{transform:translateY(-2px)}
+  .service-icon svg{width:26px;height:26px}
+  .service-card h3{margin-bottom:10px;font-size:1.3rem}
+  .service-card p{color:var(--muted);font-size:.95rem;line-height:1.7}
+
+  /* TOOLS */
+  .tools{background:var(--bg-warm);position:relative;overflow:hidden}
+  .tools::before{
+    content:"";position:absolute;top:50%;left:-150px;width:340px;height:340px;border-radius:50%;
+    background:radial-gradient(circle,rgba(184,151,90,0.12),transparent 65%);
+    transform:translateY(-50%);
+  }
+  .tools::after{
+    content:"";position:absolute;top:20%;right:-150px;width:340px;height:340px;border-radius:50%;
+    background:radial-gradient(circle,rgba(30,58,82,0.08),transparent 65%);
+  }
+  .tools .container{position:relative;z-index:1}
+  .tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .tool-card{
+    background:var(--surface);
+    border-radius:var(--radius-lg);
+    padding:42px 38px;
+    box-shadow:var(--shadow);
+    transition:all .3s;
+    display:flex;flex-direction:column;
+    position:relative;overflow:hidden;
+  }
+  .tool-card::after{
+    content:"";position:absolute;bottom:-80px;right:-80px;width:200px;height:200px;border-radius:50%;
+    background:radial-gradient(circle,rgba(30,58,82,0.06),transparent 70%);
+    transition:transform .4s;
+  }
+  .tool-card:nth-child(2)::after{background:radial-gradient(circle,rgba(184,151,90,0.10),transparent 70%)}
+  .tool-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+  .tool-card:hover::after{transform:scale(1.3)}
+  .tool-card > *{position:relative;z-index:1}
+  .tool-card .tag{
+    display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.14em;
+    text-transform:uppercase;margin-bottom:14px;color:var(--primary);
+  }
+  .tool-card:nth-child(2) .tag{color:var(--accent)}
+  .tool-card h3{margin-bottom:12px;font-size:1.55rem}
+  .tool-card p{color:var(--muted);margin-bottom:28px;flex-grow:1;line-height:1.7;font-size:.97rem}
+  .tool-card .actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .tool-link{font-size:.88rem;color:var(--ink-soft);font-weight:500;transition:color .2s;display:inline-flex;align-items:center;gap:6px}
+  .tool-link:hover{color:var(--primary)}
+  .tool-link svg{width:14px;height:14px}
+
+  /* EMBED */
+  .embed-wrap{
+    margin-top:40px;background:var(--surface);
+    border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .embed-wrap.active{display:block;animation:fade .3s}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  .embed-bar{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:16px 24px;background:var(--ink);color:#fff;
+    font-family:var(--serif);font-size:1.05rem;font-weight:500;
+  }
+  .embed-bar .embed-actions{display:flex;gap:14px;align-items:center}
+  .embed-bar a{color:rgba(255,255,255,0.85);font-size:.82rem;font-family:var(--sans);font-weight:500;display:inline-flex;align-items:center;gap:5px}
+  .embed-bar a:hover{color:#fff}
+  .embed-bar a svg{width:13px;height:13px}
+  .embed-wrap iframe{width:100%;height:820px;border:0;display:block;background:#fff}
+  .close-embed{
+    background:rgba(255,255,255,0.12);border:0;color:#fff;
+    width:32px;height:32px;border-radius:50%;cursor:pointer;
+    display:grid;place-items:center;transition:all .2s;
+  }
+  .close-embed svg{width:14px;height:14px}
+  .close-embed:hover{background:rgba(255,255,255,0.2)}
+
+  /* COMPAGNIE */
+  .compagnie{background:var(--bg)}
+  .band-card{
+    max-width:1000px;margin:0 auto;
+    background:var(--grad-band);
+    border-radius:var(--radius-lg);
+    padding:72px 56px;color:#fff;text-align:center;
+    position:relative;overflow:hidden;box-shadow:0 24px 60px rgba(21,34,51,0.22);
+  }
+  .band-card::before{
+    content:"";position:absolute;top:-180px;right:-150px;width:480px;height:480px;border-radius:50%;
+    background:radial-gradient(circle,rgba(184,151,90,0.28) 0%,transparent 65%);
+  }
+  .band-card::after{
+    content:"";position:absolute;bottom:-180px;left:-150px;width:480px;height:480px;border-radius:50%;
+    background:radial-gradient(circle,rgba(74,124,126,0.22) 0%,transparent 65%);
+  }
+  .band-card > *{position:relative;z-index:1}
+  .band-card .eyebrow{background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.18)}
+  .band-card h2{color:#fff;margin-bottom:18px}
+  .band-card h2 em{font-style:italic;color:var(--accent);font-weight:400}
+  .band-card p{color:rgba(255,255,255,0.88);font-size:1.05rem;max-width:720px;margin:0 auto;line-height:1.8}
+
+  /* WHY */
+  .why{background:var(--bg-warm)}
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .why-item{
+    background:var(--surface);padding:36px 28px;border-radius:var(--radius);
+    box-shadow:var(--shadow-sm);transition:all .3s;border:1px solid transparent;
+  }
+  .why-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(30,58,82,0.08)}
+  .why-icon{
+    width:50px;height:50px;border-radius:14px;
+    background:var(--primary-soft);color:var(--primary);
+    display:grid;place-items:center;margin-bottom:18px;
+    border:1px solid rgba(30,58,82,0.08);
+  }
+  .why-item:nth-child(2) .why-icon{background:var(--accent-soft);color:var(--accent);border-color:rgba(184,151,90,0.14)}
+  .why-item:nth-child(3) .why-icon{background:var(--teal-soft);color:var(--teal);border-color:rgba(74,124,126,0.14)}
+  .why-item:nth-child(4) .why-icon{background:var(--terracotta-soft);color:var(--terracotta);border-color:rgba(183,107,78,0.14)}
+  .why-icon svg{width:22px;height:22px}
+  .why-item h4{margin-bottom:8px;color:var(--ink);font-weight:600}
+  .why-item p{color:var(--muted);font-size:.92rem;line-height:1.7}
+
+  /* CONTACT */
+  .contact{background:var(--bg);position:relative;overflow:hidden}
+  .contact::before{
+    content:"";position:absolute;top:10%;right:-150px;width:320px;height:320px;border-radius:50%;
+    background:radial-gradient(circle,rgba(184,151,90,0.10),transparent 65%);
+  }
+  .contact::after{
+    content:"";position:absolute;bottom:10%;left:-150px;width:320px;height:320px;border-radius:50%;
+    background:radial-gradient(circle,rgba(30,58,82,0.07),transparent 65%);
+  }
+  .contact .container{position:relative;z-index:1}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:stretch}
+  .contact-info{display:flex;flex-direction:column;justify-content:space-between}
+  .contact-info > div:first-child h3{font-size:1.7rem;margin-bottom:14px}
+  .contact-info > div:first-child > p{color:var(--muted);font-size:1rem;line-height:1.75;margin-bottom:36px}
+  .contact-list{list-style:none;display:flex;flex-direction:column;gap:14px}
+  .contact-list li{
+    display:flex;gap:16px;align-items:flex-start;
+    background:var(--surface);border-radius:var(--radius-sm);
+    padding:18px 22px;box-shadow:var(--shadow-sm);transition:all .2s;
+  }
+  .contact-list li:hover{box-shadow:var(--shadow)}
+  .contact-list .ic{
+    width:42px;height:42px;border-radius:12px;flex-shrink:0;
+    background:var(--primary-soft);color:var(--primary);
+    display:grid;place-items:center;
+    border:1px solid rgba(30,58,82,0.08);
+  }
+  .contact-list li:nth-child(2) .ic{background:var(--accent-soft);color:var(--accent);border-color:rgba(184,151,90,0.14)}
+  .contact-list li:nth-child(3) .ic{background:var(--terracotta-soft);color:var(--terracotta);border-color:rgba(183,107,78,0.14)}
+  .contact-list li:nth-child(4) .ic{background:var(--teal-soft);color:var(--teal);border-color:rgba(74,124,126,0.14)}
+  .contact-list .ic svg{width:18px;height:18px}
+  .contact-list .lbl{font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:3px;font-weight:600}
+  .contact-list .val{color:var(--ink);font-size:.98rem;line-height:1.5}
+  .contact-list .val a{color:var(--ink)}
+  .contact-list .val a:hover{color:var(--primary)}
+
+  .contact-form-card{
+    background:var(--surface);padding:42px 40px;
+    border-radius:var(--radius-lg);box-shadow:var(--shadow);
+  }
+  .contact-form-card h3{font-size:1.55rem;margin-bottom:6px}
+  .contact-form-card .form-sub{color:var(--muted);font-size:.93rem;margin-bottom:26px}
+  .field{display:flex;flex-direction:column;margin-bottom:18px}
+  .field label{
+    font-size:.82rem;color:var(--ink-soft);margin-bottom:8px;font-weight:500;
+  }
+  .field input,.field select,.field textarea{
+    padding:13px 16px;border:1px solid var(--line);border-radius:var(--radius-sm);
+    background:var(--bg);font-family:var(--sans);font-size:.96rem;color:var(--ink);
+    transition:all .2s;
+  }
+  .field textarea{resize:vertical;min-height:90px}
+  .field select{cursor:pointer}
+  .field input:focus,.field select:focus,.field textarea:focus{
+    outline:none;border-color:var(--primary);background:var(--surface);
+    box-shadow:0 0 0 4px rgba(91,61,245,0.12);
+  }
+  .checkbox-row{display:flex;align-items:flex-start;gap:12px;font-size:.88rem;color:var(--ink-soft);cursor:pointer;line-height:1.5}
+  .checkbox-row input{margin-top:3px;accent-color:var(--primary);width:16px;height:16px}
+  .form-buttons{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+  .result-box{
+    margin-top:22px;background:var(--teal-soft);
+    border-left:3px solid var(--teal);
+    padding:16px 20px;border-radius:var(--radius-sm);display:none;
+  }
+  .result-box.show{display:block;animation:fade .3s}
+  .result-box h4{color:var(--ink);margin-bottom:4px;font-size:1rem;font-weight:600}
+  .result-box p{color:var(--ink-soft);font-size:.9rem}
+
+  /* FOOTER */
+  footer{background:linear-gradient(180deg,var(--primary) 0%,var(--primary-dark) 100%);color:rgba(255,255,255,0.7);padding:72px 0 32px;font-size:.92rem;position:relative;overflow:hidden}
+  footer::before{
+    content:"";position:absolute;top:-200px;left:50%;transform:translateX(-50%);
+    width:800px;height:300px;border-radius:50%;
+    background:radial-gradient(ellipse,rgba(184,151,90,0.18),transparent 70%);
+    pointer-events:none;
+  }
+  footer .container{position:relative;z-index:1}
+  .foot-grid{display:grid;grid-template-columns:2.4fr 1fr 1fr 1.4fr;gap:48px;margin-bottom:48px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,0.1)}
+  .foot-brand .brand{margin-bottom:18px}
+  .foot-brand .brand-name{color:#fff}
+  .foot-brand .brand-sub{color:rgba(255,255,255,0.6)}
+  .foot-brand .brand-mark{background:var(--accent);box-shadow:0 6px 16px rgba(184,151,90,0.22)}
+  .foot-brand .brand-mark::after{background:#fff}
+  .foot-brand p{color:rgba(255,255,255,0.6);font-size:.9rem;line-height:1.75;max-width:340px}
+  .foot-brand p a{color:var(--accent);font-weight:500}
+  footer h5{color:#fff;margin-bottom:18px;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600}
+  footer ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  footer a{color:rgba(255,255,255,0.7);transition:color .2s;font-size:.93rem}
+  footer a:hover{color:#fff}
+  .foot-contact p{margin-bottom:14px;line-height:1.55}
+  .foot-contact .lbl{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,0.5);margin-bottom:2px;font-weight:600;display:block}
+  .foot-contact a{display:block;color:#fff}
+  .foot-bottom{text-align:center;font-size:.82rem;color:rgba(255,255,255,0.45)}
+
+  /* RESPONSIVE */
+  @media(max-width:980px){
+    .services-grid{grid-template-columns:repeat(2,1fr)}
+    .why-grid{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:36px}
+    .contact-grid{grid-template-columns:1fr;gap:40px}
+  }
+  @media(max-width:760px){
+    nav ul{display:none;position:absolute;top:84px;left:16px;right:16px;background:var(--surface);flex-direction:column;padding:22px;gap:18px;border-radius:var(--radius);box-shadow:var(--shadow-lg);border:1px solid var(--line);align-items:flex-start}
+    nav ul.open{display:flex}
+    .burger{display:grid;place-items:center}
+    section{padding:70px 0}
+    .hero{padding:60px 0 80px}
+    .hero-inner{grid-template-columns:1fr;gap:40px}
+    .tool-grid{grid-template-columns:1fr}
+    .services-grid{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .form-buttons{grid-template-columns:1fr}
+    .embed-wrap iframe{height:620px}
+    .container{padding:0 22px}
+    .band-card{padding:48px 28px}
+    .contact-form-card{padding:32px 26px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="brand">
+      <div class="brand-mark">TB</div>
+      <div class="brand-text">
+        <div class="brand-name">Dott. Tommaso Bertacco</div>
+        <div class="brand-sub">Consulente Assicurativo</div>
+      </div>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav>
+      <ul id="navList">
+        <li><a href="#servizi">Servizi</a></li>
+        <li><a href="#strumenti">Strumenti</a></li>
+        <li><a href="#perche">Il mio metodo</a></li>
+        <li><a href="#contatti" class="nav-cta">Contattami</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <div>
+      <span class="hero-pill"><span class="dot"></span> Disponibile per nuove consulenze</span>
+      <h1>La protezione giusta,<br><em>scelta su misura</em> per te.</h1>
+      <p class="lead">Consulente assicurativo plurimandatario iscritto al RUI sezione E. Collaboro con molte compagnie per costruire la soluzione più adatta a te, alla tua famiglia o alla tua impresa, con trasparenza e indipendenza.</p>
+      <div class="hero-actions">
+        <a href="#strumenti" class="btn btn-primary">
+          Avvia un'analisi
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#contatti" class="btn btn-soft">Fissa un appuntamento</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="quote-mark">"</div>
+      <div class="quote">Non vendo polizze: progetto la tua protezione, partendo dalle tue reali esigenze.</div>
+      <div class="body">Un approccio consulenziale e indipendente. Analizzo il tuo profilo, individuo i rischi e seleziono per te le soluzioni più efficienti tra quelle disponibili sul mercato.</div>
+      <div class="signoff">
+        <div class="signoff-mark">TB</div>
+        <div class="signoff-text">
+          <strong>Dott. Tommaso Bertacco</strong>
+          Consulente assicurativo plurimandatario
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIZI -->
+<section class="services" id="servizi">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Aree di consulenza</span>
+      <h2>Tutela completa per ogni esigenza</h2>
+      <p>Dalla protezione del veicolo al patrimonio aziendale, passando per famiglia e previdenza: un unico interlocutore per costruire e seguire il tuo piano assicurativo.</p>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 14h18l-1.5-5.5a2 2 0 0 0-1.9-1.5H6.4a2 2 0 0 0-1.9 1.5L3 14z"/>
+            <path d="M3 14v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-1h10v1a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3"/>
+            <circle cx="7" cy="14" r="1.2"/><circle cx="17" cy="14" r="1.2"/>
+          </svg>
+        </div>
+        <h3>Auto &amp; Moto</h3>
+        <p>RC obbligatoria, Kasko, Furto e Incendio, cristalli, tutela legale e assistenza stradale. Confronto e selezione tra le proposte delle compagnie partner.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 11l9-7 9 7"/><path d="M5 10v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9"/>
+            <path d="M10 20v-5h4v5"/>
+          </svg>
+        </div>
+        <h3>Casa &amp; Famiglia</h3>
+        <p>Incendio fabbricato, furto del contenuto, responsabilità civile capofamiglia, danni d'acqua, eventi atmosferici e catastrofali, tutela legale.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 22l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.6z"/>
+          </svg>
+        </div>
+        <h3>Vita &amp; Salute</h3>
+        <p>Temporanea Caso Morte, invalidità permanente, dread disease, rimborso spese mediche, Long Term Care e protezione del reddito.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="7" width="18" height="13" rx="2"/>
+            <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+            <path d="M3 13h18"/>
+          </svg>
+        </div>
+        <h3>Imprese &amp; Professionisti</h3>
+        <p>RC Professionale, RC Generale, incendio attività, cyber risk, tutela legale d'impresa, D&amp;O e coperture per soci e collaboratori.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 17l5-5 4 4 8-8"/><path d="M14 8h6v6"/>
+          </svg>
+        </div>
+        <h3>Previdenza &amp; Risparmio</h3>
+        <p>Piani Individuali Pensionistici, polizze di accumulo, soluzioni di ramo I e ramo III per integrare la pensione pubblica e proteggere il capitale.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3 2"/>
+          </svg>
+        </div>
+        <h3>Consulenza &amp; Sinistri</h3>
+        <p>Analisi del portafoglio esistente, revisione annuale delle coperture e assistenza diretta nella gestione di ogni sinistro.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STRUMENTI -->
+<section class="tools" id="strumenti">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow mint">Strumenti online</span>
+      <h2>Inizia subito, in pochi minuti</h2>
+      <p>Due strumenti pensati per orientarti: un percorso di analisi della protezione e un simulatore di preventivo RC Auto. Una prima valutazione che potremo poi approfondire insieme.</p>
+    </div>
+
+    <div class="tool-grid">
+
+      <div class="tool-card">
+        <span class="tag">Strumento 01</span>
+        <h3>Analisi della protezione</h3>
+        <p>Un questionario guidato per misurare il livello di protezione tuo, della tua famiglia e del tuo patrimonio. Identifica le aree scoperte e suggerisce le priorità del tuo piano assicurativo.</p>
+        <div class="actions">
+          <button class="btn btn-gradient" data-embed="protezione" data-url="https://tommasobertacco.github.io/analisi-protezione/">Avvia l'analisi</button>
+          <a class="tool-link" href="https://tommasobertacco.github.io/analisi-protezione/" target="_blank" rel="noopener">
+            Nuova scheda
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <span class="tag">Strumento 02</span>
+        <h3>Preventivo RC Auto</h3>
+        <p>Compila il simulatore con i dati del veicolo e del proprietario per ottenere una stima del premio. Su queste basi potrò poi proporti il confronto puntuale tra le compagnie partner.</p>
+        <div class="actions">
+          <button class="btn btn-accent" data-embed="rcauto" data-url="https://tommasobertacco.github.io/preventivo-rc-auto/">Calcola il preventivo</button>
+          <a class="tool-link" href="https://tommasobertacco.github.io/preventivo-rc-auto/" target="_blank" rel="noopener">
+            Nuova scheda
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- iframe contenitore -->
+    <div class="embed-wrap" id="embedWrap">
+      <div class="embed-bar">
+        <span id="embedTitle">Strumento</span>
+        <div class="embed-actions">
+          <a id="embedOpen" href="#" target="_blank" rel="noopener">
+            Apri in nuova scheda
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <button class="close-embed" id="embedClose" aria-label="Chiudi">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </div>
+      <iframe id="embedFrame" src="" title="Strumento" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- COMPAGNIE -->
+<section class="compagnie" id="compagnie">
+  <div class="container">
+    <div class="band-card">
+      <span class="eyebrow">Multimandato</span>
+      <h2>Collaboro con molte compagnie</h2>
+      <p>In qualità di consulente assicurativo plurimandatario iscritto al RUI sezione E e vigilato IVASS, posso intermediare prodotti di numerose compagnie del mercato italiano. Questo mi consente di confrontare le soluzioni disponibili e proporti quella più efficiente per il tuo profilo, senza vincoli commerciali.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PERCHÉ ME -->
+<section class="why" id="perche">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Il mio metodo</span>
+      <h2>Quattro principi, una sola direzione</h2>
+      <p>La mia missione è proteggere il tuo patrimonio e la tua serenità, non collocare prodotti. Lavoro in totale trasparenza, con un approccio personalizzato e una relazione di lungo periodo.</p>
+    </div>
+    <div class="why-grid">
+
+      <div class="why-item">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/>
+          </svg>
+        </div>
+        <h4>Indipendenza</h4>
+        <p>Plurimandatario iscritto al RUI sez. E: scelgo per te tra molte compagnie, senza vincoli commerciali.</p>
+      </div>
+
+      <div class="why-item">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3 2"/>
+          </svg>
+        </div>
+        <h4>Reattività</h4>
+        <p>Preventivi e analisi entro 24 ore lavorative, assistenza diretta in caso di sinistro o variazione contrattuale.</p>
+      </div>
+
+      <div class="why-item">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+        </div>
+        <h4>Trasparenza</h4>
+        <p>Spiego con chiarezza coperture, esclusioni, massimali e franchigie. Niente clausole nascoste.</p>
+      </div>
+
+      <div class="why-item">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 0 1 15-6.7L21 8"/>
+            <path d="M21 3v5h-5"/>
+            <path d="M21 12a9 9 0 0 1-15 6.7L3 16"/>
+            <path d="M3 21v-5h5"/>
+          </svg>
+        </div>
+        <h4>Continuità</h4>
+        <p>Revisione annuale del portafoglio per adeguare le coperture all'evoluzione della tua vita e del tuo lavoro.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTATTI -->
+<section class="contact" id="contatti">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow accent">Contatti</span>
+      <h2>Parliamo della tua protezione</h2>
+      <p>Compila il modulo o usa i recapiti diretti: ti rispondo personalmente entro 24 ore lavorative.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <div>
+          <h3>Resta in contatto</h3>
+          <p>Scegli il canale che preferisci: ti rispondo personalmente, senza intermediari, con la stessa cura che metterei nell'analisi della tua protezione.</p>
+          <ul class="contact-list">
+
+            <li>
+              <span class="ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.86 19.86 0 0 1 2.08 4.18 2 2 0 0 1 4.07 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.89.69 2.78a2 2 0 0 1-.45 2.11L8 9.91a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.11-.45c.89.33 1.82.56 2.78.69A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </span>
+              <div>
+                <div class="lbl">Telefono · WhatsApp</div>
+                <div class="val"><a href="tel:+393420647740">+39 342 064 7740</a></div>
+              </div>
+            </li>
+
+            <li>
+              <span class="ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="M3 7l9 6 9-6"/>
+                </svg>
+              </span>
+              <div>
+                <div class="lbl">Email professionale</div>
+                <div class="val"><a href="mailto:t.bertacco@mjmass.it">t.bertacco@mjmass.it</a></div>
+              </div>
+            </li>
+
+            <li>
+              <span class="ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="M3 7l9 6 9-6"/>
+                </svg>
+              </span>
+              <div>
+                <div class="lbl">Email personale</div>
+                <div class="val"><a href="mailto:tommaso.bertacco@gmail.com">tommaso.bertacco@gmail.com</a></div>
+              </div>
+            </li>
+
+            <li>
+              <span class="ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <path d="M3 9h18"/>
+                  <path d="M8 14h3"/>
+                </svg>
+              </span>
+              <div>
+                <div class="lbl">Dati professionali</div>
+                <div class="val">RUI sez. E · n. E000752650<br>P.IVA 04559810249</div>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h3>Scrivimi un messaggio</h3>
+        <p class="form-sub">Compila i campi e scegli il canale di invio: email o WhatsApp. Il messaggio mi arriverà direttamente.</p>
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="kNome">Nome e cognome</label>
+            <input type="text" id="kNome" required>
+          </div>
+          <div class="field">
+            <label for="kEmail">Indirizzo email</label>
+            <input type="email" id="kEmail" required>
+          </div>
+          <div class="field">
+            <label for="kTel">Telefono</label>
+            <input type="tel" id="kTel">
+          </div>
+          <div class="field">
+            <label for="kOgg">Oggetto della richiesta</label>
+            <select id="kOgg" required>
+              <option value="">Seleziona un'opzione</option>
+              <option>Richiesta preventivo</option>
+              <option>Analisi protezione</option>
+              <option>Consulenza polizza esistente</option>
+              <option>Assistenza sinistro</option>
+              <option>Altro</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="kMsg">Messaggio</label>
+            <textarea id="kMsg" rows="4" required></textarea>
+          </div>
+          <div class="field">
+            <label class="checkbox-row">
+              <input type="checkbox" id="kPriv" required>
+              <span>Ho letto e accetto l'informativa privacy ai sensi del GDPR (UE 2016/679).</span>
+            </label>
+          </div>
+          <div class="form-buttons">
+            <button type="button" id="sendEmail" class="btn btn-primary btn-wide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M3 7l9 6 9-6"/>
+              </svg>
+              Invia via Email
+            </button>
+            <button type="button" id="sendWa" class="btn btn-wa btn-wide">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.8-.7-1.4-1.6-1.6-1.9-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2.1-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.3 3.1c.2.2 2.2 3.3 5.3 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.3-.7.3-1.2.2-1.4-.1-.2-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.7.4 3.3 1.2 4.7L2 22l5.4-1.2c1.4.8 2.9 1.2 4.6 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/>
+              </svg>
+              Invia via WhatsApp
+            </button>
+          </div>
+          <div class="result-box" id="contactResult"></div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <div class="brand-mark">TB</div>
+          <div class="brand-text">
+            <div class="brand-name">Dott. Tommaso Bertacco</div>
+            <div class="brand-sub">Consulente Assicurativo</div>
+          </div>
+        </div>
+        <p>Consulente assicurativo plurimandatario iscritto al RUI – sezione E, n. E000752650. Vigilato IVASS. Per la tutela del consumatore: <a href="https://www.ivass.it" target="_blank" rel="noopener">www.ivass.it</a>.</p>
+      </div>
+      <div>
+        <h5>Navigazione</h5>
+        <ul>
+          <li><a href="#servizi">Servizi</a></li>
+          <li><a href="#strumenti">Strumenti</a></li>
+          <li><a href="#compagnie">Multimandato</a></li>
+          <li><a href="#perche">Metodo</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legale</h5>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">Informativa IVASS</a></li>
+          <li><a href="#">Reclami</a></li>
+        </ul>
+      </div>
+      <div class="foot-contact">
+        <h5>Contatti diretti</h5>
+        <p>
+          <span class="lbl">Telefono · WhatsApp</span>
+          <a href="tel:+393420647740">+39 342 064 7740</a>
+        </p>
+        <p>
+          <span class="lbl">Email professionale</span>
+          <a href="mailto:t.bertacco@mjmass.it">t.bertacco@mjmass.it</a>
+        </p>
+        <p>
+          <span class="lbl">Email personale</span>
+          <a href="mailto:tommaso.bertacco@gmail.com">tommaso.bertacco@gmail.com</a>
+        </p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 Dott. Tommaso Bertacco — Consulente Assicurativo Plurimandatario · RUI sez. E n. E000752650 · P.IVA 04559810249
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* MENU MOBILE */
+  const burger=document.getElementById('burger');
+  const navList=document.getElementById('navList');
+  burger.addEventListener('click',()=>navList.classList.toggle('open'));
+  navList.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navList.classList.remove('open')));
+
+  /* EMBED TOOL ESTERNI */
+  const embedWrap=document.getElementById('embedWrap');
+  const embedFrame=document.getElementById('embedFrame');
+  const embedTitle=document.getElementById('embedTitle');
+  const embedOpen=document.getElementById('embedOpen');
+  const titles={protezione:'Analisi della protezione',rcauto:'Preventivo RC Auto'};
+  document.querySelectorAll('[data-embed]').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const key=btn.dataset.embed;
+      const url=btn.dataset.url;
+      embedFrame.src=url;
+      embedTitle.textContent=titles[key]||'Strumento';
+      embedOpen.firstChild.textContent='Apri in nuova scheda ';
+      embedOpen.href=url;
+      embedWrap.classList.add('active');
+      setTimeout(()=>embedWrap.scrollIntoView({behavior:'smooth',block:'start'}),100);
+    });
+  });
+  document.getElementById('embedClose').addEventListener('click',()=>{
+    embedWrap.classList.remove('active');
+    embedFrame.src='';
+  });
+
+  /* FORM CONTATTI – invio via Email o WhatsApp */
+  const DEST_EMAIL='t.bertacco@mjmass.it';
+  const DEST_WA='393420647740';
+
+  function raccogliDati(){
+    const nome=document.getElementById('kNome').value.trim();
+    const email=document.getElementById('kEmail').value.trim();
+    const tel=document.getElementById('kTel').value.trim();
+    const ogg=document.getElementById('kOgg').value;
+    const msg=document.getElementById('kMsg').value.trim();
+    const priv=document.getElementById('kPriv').checked;
+    if(!priv){alert('Per inviare il messaggio devi accettare l\'informativa privacy.');return null;}
+    if(!nome||!email||!ogg||!msg){alert('Compila tutti i campi obbligatori (Nome, Email, Oggetto, Messaggio).');return null;}
+    return {nome,email,tel,ogg,msg};
+  }
+
+  function mostraConferma(canale,nome){
+    const box=document.getElementById('contactResult');
+    box.innerHTML=`<h4>Messaggio pronto per essere inviato via ${canale}</h4>
+      <p>Si è aperta una nuova finestra con il messaggio precompilato. Premi "Invia" per completare. Grazie ${nome.split(' ')[0]}.</p>`;
+    box.classList.add('show');
+  }
+
+  document.getElementById('sendEmail').addEventListener('click',()=>{
+    const d=raccogliDati();if(!d)return;
+    const subject=`[Sito Web] ${d.ogg} – ${d.nome}`;
+    const corpo=`Nome e cognome: ${d.nome}\nEmail: ${d.email}\nTelefono: ${d.tel||'(non indicato)'}\nOggetto: ${d.ogg}\n\nMessaggio:\n${d.msg}`;
+    const url=`mailto:${DEST_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(corpo)}`;
+    window.location.href=url;
+    mostraConferma('email',d.nome);
+  });
+
+  document.getElementById('sendWa').addEventListener('click',()=>{
+    const d=raccogliDati();if(!d)return;
+    const testo=
+`*Nuova richiesta dal sito*
+
+*Nome:* ${d.nome}
+*Email:* ${d.email}
+*Telefono:* ${d.tel||'(non indicato)'}
+*Oggetto:* ${d.ogg}
+
+*Messaggio:*
+${d.msg}`;
+    const url=`https://wa.me/${DEST_WA}?text=${encodeURIComponent(testo)}`;
+    window.open(url,'_blank');
+    mostraConferma('WhatsApp',d.nome);
+  });
+</script>
+</body>
+</html>
